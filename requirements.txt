@@ -1,0 +1,8 @@
+# System packages (Arch/CachyOS via yay/pacman):
+# python-pytorch-cuda python-numpy python-pillow
+#
+# tkinter — системный пакет python
+
+numpy
+Pillow
+torch
